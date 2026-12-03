@@ -1,0 +1,27 @@
+{
+  "name": "agrimitra",
+  "version": "1.0.0",
+  "description": "Digital platform connecting farmers with buyers for transparent agricultural trade",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && nodemon index.js",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install",
+    "start": "node server/index.js"
+  },
+  "keywords": [
+    "agriculture",
+    "marketplace",
+    "farmers",
+    "fpo",
+    "supply-chain"
+  ],
+  "author": "Agrimitra Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.0.2"
+  }
+}

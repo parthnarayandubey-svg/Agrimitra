@@ -1,0 +1,98 @@
+═══════════════════════════════════════════════════════════════
+              🌾 AGRIMITRA - HOW TO START 🌾
+═══════════════════════════════════════════════════════════════
+
+✅ NO MONGODB INSTALLATION REQUIRED!
+   This version uses an in-memory database.
+
+═══════════════════════════════════════════════════════════════
+                      🚀 QUICK START
+═══════════════════════════════════════════════════════════════
+
+METHOD 1: DOUBLE-CLICK (EASIEST)
+---------------------------------
+Just double-click:  START.bat
+
+That's it! Two windows will open:
+  1. Backend Server (black window)
+  2. Frontend (another window + browser)
+
+═══════════════════════════════════════════════════════════════
+
+METHOD 2: MANUAL (If batch file doesn't work)
+----------------------------------------------
+
+Step 1: Open Command Prompt/PowerShell
+
+Step 2: Start Backend Server
+   cd "c:\Users\Parth Narayan Dubey\Desktop\agrimitra\server"
+   npm start
+
+Step 3: Open NEW Command Prompt/PowerShell
+
+Step 4: Start Frontend
+   cd "c:\Users\Parth Narayan Dubey\Desktop\agrimitra\client"
+   npm start
+
+Step 5: Open browser to: http://localhost:3000
+
+═══════════════════════════════════════════════════════════════
+                   🔐 LOGIN CREDENTIALS
+═══════════════════════════════════════════════════════════════
+
+After the app opens, login with:
+
+Role         Email                  Password
+------       -----                  --------
+Farmer       farmer@demo.com        demo123
+Wholesaler   buyer@demo.com         demo123
+Retailer     retailer@demo.com      demo123
+FPO          fpo@demo.com           demo123
+Admin        admin@demo.com         demo123
+
+═══════════════════════════════════════════════════════════════
+                      📱 WHAT TO TEST
+═══════════════════════════════════════════════════════════════
+
+As FARMER:
+  → Dashboard shows your products
+  → Click "List New Product" to add items
+  → Check "Orders" for incoming purchases
+
+As WHOLESALER/BUYER:
+  → Browse Marketplace
+  → Click any product to view details
+  → Place an order
+  → Track in "Orders" page
+
+As ADMIN:
+  → View platform statistics
+  → Verify users
+  → Monitor all activity
+
+═══════════════════════════════════════════════════════════════
+                  ❓ TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════
+
+Problem: "npm is not recognized"
+Solution: Install Node.js from https://nodejs.org/
+
+Problem: "Port 3000 already in use"
+Solution: Close other apps, or restart computer
+
+Problem: Page doesn't load
+Solution: Wait 30 seconds after starting, then refresh
+
+Problem: Login doesn't work
+Solution: Make sure backend window shows "✅ Agrimitra is LIVE!"
+
+═══════════════════════════════════════════════════════════════
+
+🎊 THAT'S IT! YOU'RE READY TO GO!
+
+For detailed documentation, see:
+  - README.md
+  - RUN_ME.md
+  - PROJECT_SUMMARY.md
+
+═══════════════════════════════════════════════════════════════
